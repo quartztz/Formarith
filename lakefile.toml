@@ -1,0 +1,10 @@
+name = "formarith"
+version = "0.1.0"
+defaultTargets = ["formarith"]
+
+[[lean_lib]]
+name = "Formarith"
+
+[[lean_exe]]
+name = "formarith"
+root = "Main"
